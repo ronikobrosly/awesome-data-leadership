@@ -34,7 +34,7 @@ PRs welcome — quality > quantity
 - [BI and Analytics Within an Organization](#bi-and-analytics-within-an-organization) (21)
 - [Management Skills](#management-skills) (8)
 - [Data Platforms](#data-platforms) (17)
-- [Data Governance](#data-governance) (6)
+- [Data Governance](#data-governance) (7)
 
 
 ## Hiring
@@ -277,4 +277,5 @@ Author | Title | One-sentence summary | Year
 [Yali Sassoon](https://uk.linkedin.com/in/yalisassoon) | [Why Data Contracts are Obviously a Good Idea. And why there is so much resistance to this idea from the community around the Modern Data Stack ](https://datacreation.substack.com/p/why-data-contracts-are-obviously) | Briefly describes the importance of data contracts, provides an example of a complaint against contracts, and then how complaints arise because practitioners are stuck in the “data is oil” paradigm i.e. assume that the data is extracted, rather than deliberately creating data. | 2022
 [Crystal Lewis](https://www.linkedin.com/in/crystal-lewis-922b4193/) | [Using a data dictionary as your roadmap to quality data](https://cghlewis.com/blog/data_dictionary/) | A bit more for an academic or research audience, provides a style guide and suggestions on making an effective data dictionary and nomenclature for data models. | 2022
 [Maggie Hays](https://www.linkedin.com/in/maggie-hays/) | [Data Governance, but Make It a Team Sport](https://towardsdatascience.com/data-governance-but-make-it-a-team-sport-30dc0164fb7c) | Outlines an iterative framework (with examples) to introduce data governance within an organization (includes identify the chief data problem(s) to solve, set clear goals to resolve these problems, start small before you go big, drive incremental action, and then measure progress and iterate). | 2023
+[Rhutula Jadhav](https://github.com/rhutula-jadhav) | [Naming Governance for AI](https://github.com/rhutula-jadhav/naming-governance-for-ai) | Inconsistent names quietly block AI and automation, so treat naming as data governance: a fixed name structure, a decision order, one separator, a length rule, one source of truth, clear field meanings, named owners and tracked changes. | 2026
 
