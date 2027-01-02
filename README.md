@@ -22,7 +22,7 @@ PRs welcome — quality > quantity
 
 - [Hiring](#hiring) (37)
 - [Culture](#culture) (28)
-- [Impact](#impact) (22)
+- [Impact](#impact) (23)
 - [Strategy](#strategy) (33)
 - [Diversity Equity and Inclusion](#diversity-equity-and-inclusion) (19)
 - [Project Management](#project-management) (19)
@@ -118,6 +118,7 @@ Author | Title | One-sentence summary | Year
 
 Author | Title | One-sentence summary | Year
 ---|---|---|---
+Szymon Paluch | [How to calculate AI ROI and set a budget](https://szymonpaluch.com/blog/posts/ai-project-payback) | A fictional laundry shows how a delay in reducing outsourced labour costs changes the maximum affordable quote for an AI project. | 2026
 [Joe Reis](https://joereis.substack.com/) | [The 2026 State of Data Engineering Survey](https://joereis.github.io/practical_data_data_eng_survey) | A survey of 1,101 data professionals finding that organizational challenges outrank technical debt as the biggest bottleneck, teams spend roughly 60% of their week on data quality and firefighting, and 82% use AI daily (includes an interactive explorer of the raw data). | 2026
 Abdul Fahad Noori (Datalere/Eckerson Group) | [Data & Analytics ROI, Part Three: Three Initiatives, One Year](https://www.datalere.com/articles/data-analytics-roi-part-three-three-initiatives-one-year) | A worked example of an ROI framework that tracks three bank analytics initiatives over a year, showing how a blended portfolio number can hide underperforming initiatives. | 2026
 [Gergely Orosz](https://www.linkedin.com/in/gergelyorosz) | [What's the ROI of software engineers' spending on AI?](https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers) | Looks at data from 27 companies on per-engineer AI tool spend versus shipping velocity and PR throughput, the kind of evidence leaders need as AI budgets balloon. | 2026
